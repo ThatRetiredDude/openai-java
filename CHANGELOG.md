@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.12.2](https://github.com/openai/openai-java/compare/v5.12.1...v5.12.2) (2026-12-24)
+
+
+### Build System
+
+* bump jvm in / ([#1566](https://github.com/openai/openai-java/issues/1566)) ([e060883](https://github.com/openai/openai-java/commit/e060883947af3a5cbeb353b0326d876feee2e110))
+
 ## [5.12.1](https://github.com/openai/openai-java/compare/v5.12.0...v5.12.1) (2026-12-23)
 
 
